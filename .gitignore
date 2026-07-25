@@ -1,0 +1,21 @@
+# ambientes virtuais
+.venv/
+venv/
+ENV/
+
+# variáveis de ambiente e segredos 
+.env.prod
+.env.staging
+*.pem
+*.key
+
+# python / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# IDEs
+.idea/
+.vscode/

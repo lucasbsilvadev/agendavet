@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: agendavet_db_dev
+    restart: always
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-agendavet_admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-secret_postgres_password}
+      POSTGRES_DB: ${POSTGRES_DB:-agendavet_db}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      
+      # script para subir DB
+      
+      - ./scripts/init_db.sql:/docker-entrypoint-initdb.d/init_db.sql
+
+      # script inicial para habilitar a extensão btree_gist nativamente
+
+      - ./scripts/init-db.sql:/docker-entrypoint-initdb.d/init-db.sql
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-agendavet_admin} -d ${POSTGRES_DB:-agendavet_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:

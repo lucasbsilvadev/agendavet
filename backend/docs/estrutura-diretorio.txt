@@ -1,0 +1,45 @@
+|-- backend
+|   |-- Dockerfile
+|   |-- alembic
+|   |   |-- env.py
+|   |   `-- versions
+|   |-- alembic.ini
+|   |-- app
+|   |   |-- __init__.py
+|   |   |-- core
+|   |   |   |-- __init__.py
+|   |   |   |-- config.py
+|   |   |   |-- database.py
+|   |   |   |-- exceptions.py
+|   |   |   `-- security.py
+|   |   |-- main.py
+|   |   |-- modules
+|   |   |   |-- __init__.py
+|   |   |   |-- agendamentos
+|   |   |   |   `-- __init__.py
+|   |   |   |-- auth
+|   |   |   |   `-- __init__.py
+|   |   |   |-- pets
+|   |   |   |   `-- __init__.py
+|   |   |   |-- profissionais
+|   |   |   |   `-- __init__.py
+|   |   |   |-- servicos
+|   |   |   |   `-- __init__.py
+|   |   |   |-- tutores
+|   |   |   |   `-- __init__.py
+|   |   |   `-- usuarios
+|   |   |       `-- __init__.py
+|   |   `-- shared
+|   |       |-- __init__.py
+|   |       |-- dependencies.py
+|   |       `-- models_base.py
+|   |-- docs
+|   |   `-- estrutura-diretorio.txt
+|   |-- requirements
+|   |   |-- base.txt
+|   |   |-- dev.txt
+|   |   `-- prod.txt
+|   |-- scripts
+|   |   `-- init_db.sql
+|   `-- tests
+`-- docker-compose.yml
