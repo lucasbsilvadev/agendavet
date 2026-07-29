@@ -1,13 +1,25 @@
 |-- backend
 |   |-- Dockerfile
 |   |-- alembic
+|   |   |-- __pycache__
+|   |   |   `-- env.cpython-311.pyc
 |   |   |-- env.py
+|   |   |-- script.py.mako
 |   |   `-- versions
+|   |       |-- __pycache__
+|   |       |   `-- e3358b3198a9_create_initial_schema.cpython-311.pyc
+|   |       `-- e3358b3198a9_create_initial_schema.py
 |   |-- alembic.ini
 |   |-- app
 |   |   |-- __init__.py
+|   |   |-- __pycache__
+|   |   |   `-- __init__.cpython-311.pyc
 |   |   |-- core
 |   |   |   |-- __init__.py
+|   |   |   |-- __pycache__
+|   |   |   |   |-- __init__.cpython-311.pyc
+|   |   |   |   |-- config.cpython-311.pyc
+|   |   |   |   `-- database.cpython-311.pyc
 |   |   |   |-- config.py
 |   |   |   |-- database.py
 |   |   |   |-- exceptions.py
@@ -15,22 +27,51 @@
 |   |   |-- main.py
 |   |   |-- modules
 |   |   |   |-- __init__.py
+|   |   |   |-- __pycache__
+|   |   |   |   `-- __init__.cpython-311.pyc
 |   |   |   |-- agendamentos
-|   |   |   |   `-- __init__.py
+|   |   |   |   |-- __init__.py
+|   |   |   |   |-- __pycache__
+|   |   |   |   |   |-- __init__.cpython-311.pyc
+|   |   |   |   |   `-- models.cpython-311.pyc
+|   |   |   |   `-- models.py
 |   |   |   |-- auth
 |   |   |   |   `-- __init__.py
 |   |   |   |-- pets
-|   |   |   |   `-- __init__.py
+|   |   |   |   |-- __init__.py
+|   |   |   |   |-- __pycache__
+|   |   |   |   |   |-- __init__.cpython-311.pyc
+|   |   |   |   |   `-- models.cpython-311.pyc
+|   |   |   |   `-- models.py
 |   |   |   |-- profissionais
-|   |   |   |   `-- __init__.py
+|   |   |   |   |-- __init__.py
+|   |   |   |   |-- __pycache__
+|   |   |   |   |   |-- __init__.cpython-311.pyc
+|   |   |   |   |   `-- models.cpython-311.pyc
+|   |   |   |   `-- models.py
 |   |   |   |-- servicos
-|   |   |   |   `-- __init__.py
+|   |   |   |   |-- __init__.py
+|   |   |   |   |-- __pycache__
+|   |   |   |   |   |-- __init__.cpython-311.pyc
+|   |   |   |   |   `-- models.cpython-311.pyc
+|   |   |   |   `-- models.py
 |   |   |   |-- tutores
-|   |   |   |   `-- __init__.py
+|   |   |   |   |-- __init__.py
+|   |   |   |   |-- __pycache__
+|   |   |   |   |   |-- __init__.cpython-311.pyc
+|   |   |   |   |   `-- models.cpython-311.pyc
+|   |   |   |   `-- models.py
 |   |   |   `-- usuarios
-|   |   |       `-- __init__.py
+|   |   |       |-- __init__.py
+|   |   |       |-- __pycache__
+|   |   |       |   |-- __init__.cpython-311.pyc
+|   |   |       |   `-- models.cpython-311.pyc
+|   |   |       `-- models.py
 |   |   `-- shared
 |   |       |-- __init__.py
+|   |       |-- __pycache__
+|   |       |   |-- __init__.cpython-311.pyc
+|   |       |   `-- models_base.cpython-311.pyc
 |   |       |-- dependencies.py
 |   |       `-- models_base.py
 |   |-- docs
@@ -40,6 +81,10 @@
 |   |   |-- dev.txt
 |   |   `-- prod.txt
 |   |-- scripts
-|   |   `-- init_db.sql
 |   `-- tests
-`-- docker-compose.yml
+|-- docker-compose.yml
+`-- scripts
+    |-- init-db.sql
+    `-- init_db.sql
+
+32 directories, 56 files

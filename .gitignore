@@ -4,8 +4,11 @@ venv/
 ENV/
 
 # variáveis de ambiente e segredos 
+/backend/.env
+.env.dev
 .env.prod
 .env.staging
+.env
 *.pem
 *.key
 
@@ -18,4 +21,4 @@ __pycache__/
 
 # IDEs
 .idea/
-.vscode/
+.vscode/".env" 
