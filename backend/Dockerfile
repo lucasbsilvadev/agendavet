@@ -1,4 +1,4 @@
-# STAGE 1: Base (Compartilhado)
+# stage 1: base (compartilhado)
 
 FROM python:3.12-slim AS python-base
 
@@ -9,7 +9,7 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /app
 
-# Instala dependências do SO
+# dependências do SO
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
@@ -18,7 +18,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 COPY requirements/base.txt ./requirements/base.txt
 
-# STAGE 2: desenvolvimento (local/CI/testes)
+# stage 2: desenvolvimento (local/CI/testes)
 
 FROM python-base AS development
 
@@ -31,7 +31,7 @@ EXPOSE 8000
 
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]
 
-# STAGE 3: Production Build (Final Runtime)
+# stage 3: production build (final runtime)
 
 FROM python-base AS production
 
